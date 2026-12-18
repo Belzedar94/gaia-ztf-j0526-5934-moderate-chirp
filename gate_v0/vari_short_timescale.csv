@@ -1,0 +1,2 @@
+solution_id,source_id,amplitude_estimate,number_of_fov_transits,mean_of_fov_abbe_values,variogram_num_points,variogram_char_timescales,variogram_values,frequency
+375733909536726933,282679289838317184,0.116964236,93,0.9294488,1,(0.3236),(0.009003551419056151),32.485633850097656

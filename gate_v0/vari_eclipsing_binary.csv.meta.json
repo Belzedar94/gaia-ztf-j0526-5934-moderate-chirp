@@ -1,0 +1,19 @@
+{
+  "accessed": "2026-12-17T21:08:00Z",
+  "content_type": "text/csv",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": {
+      "FORMAT": "csv",
+      "LANG": "ADQL",
+      "MAXREC": "100000",
+      "QUERY": "SELECT * FROM gaiadr4.vari_eclipsing_binary WHERE source_id=282679289838317184",
+      "REQUEST": "doQuery"
+    },
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+  },
+  "sha256": "0471eaeba0448e2377feeadaf3a6b922fe5483f8de34bc6cc52a47457536ea1f",
+  "size": 1280
+}

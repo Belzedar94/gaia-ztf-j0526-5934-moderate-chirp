@@ -1,0 +1,168 @@
+{
+  "group_by": [],
+  "meta": {
+    "cost_usd": 0.0001,
+    "count": 23,
+    "db_response_time_ms": 30,
+    "groups_count": null,
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "page": 1,
+    "per_page": 175,
+    "x_query": {
+      "oql": "get works citing (W4391680741)",
+      "oqo": {
+        "filter_rows": [
+          {
+            "column_id": "referenced_works",
+            "value": "W4391680741"
+          }
+        ],
+        "get_rows": "works"
+      },
+      "order": "most cited (age-adjusted) first",
+      "order_default": true,
+      "url": "/works?filter=referenced_works:W4391680741&per_page=175",
+      "x_new_oql": "get works citing (W4391680741)"
+    }
+  },
+  "results": [
+    {
+      "doi": "https://doi.org/10.1088/1361-6633/adc9be",
+      "id": "https://openalex.org/W4409232182",
+      "publication_date": "2025-05-01",
+      "title": "Gravitational wave astronomy with TianQin"
+    },
+    {
+      "doi": "https://doi.org/10.1051/0004-6361/202554925",
+      "id": "https://openalex.org/W4412030279",
+      "publication_date": "2025-08-01",
+      "title": "A catalogue of ultracompact mass-transferring white dwarf binaries"
+    },
+    {
+      "doi": "https://doi.org/10.1016/b978-0-443-21439-4.00043-2",
+      "id": "https://openalex.org/W4410219122",
+      "publication_date": "2025-05-09",
+      "title": "Hot subdwarf stars"
+    },
+    {
+      "doi": "https://doi.org/10.3847/1538-4365/adc0fc",
+      "id": "https://openalex.org/W4410132695",
+      "publication_date": "2025-05-01",
+      "title": "Minute-cadence Observations of the Galactic Plane with the Wide Field Survey Telescope (WFST): Overview, Methodology, and Early Results"
+    },
+    {
+      "doi": "https://doi.org/10.1051/0004-6361/202451411",
+      "id": "https://openalex.org/W4405302995",
+      "publication_date": "2025-01-01",
+      "title": "Radial velocity variability fractions of different types of hot subdwarf stars"
+    },
+    {
+      "doi": "https://doi.org/10.21203/rs.3.rs-8716749/v1",
+      "id": "https://openalex.org/W7130598306",
+      "publication_date": "2026-02-20",
+      "title": "Dual Nature of M Dwarf Star: Auroral Activity Meets Solar-like Bursts"
+    },
+    {
+      "doi": "https://doi.org/10.3847/1538-4357/ae9d7d",
+      "id": "https://openalex.org/W7203929877",
+      "publication_date": "2026-10-12",
+      "title": "A Systematic Gaia\u2013ZTF Search for Short-period Blue Compact-binary Candidates"
+    },
+    {
+      "doi": "https://doi.org/10.1051/0004-6361/202554302",
+      "id": "https://openalex.org/W4411202362",
+      "publication_date": "2025-07-01",
+      "title": "Comparing population synthesis models of compact double white dwarfs to electromagnetic observations"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.rinp.2024.107568",
+      "id": "https://openalex.org/W4392640707",
+      "publication_date": "2024-03-11",
+      "title": "Compact objects in close orbits as gravitational wave sources: Formation scenarios and properties"
+    },
+    {
+      "doi": "https://doi.org/10.3847/1538-3881/ada7eb",
+      "id": "https://openalex.org/W4407420046",
+      "publication_date": "2025-02-12",
+      "title": "Minute-cadence Observations of the LAMOST Fields with the TMTS. VI. Physical Parameters of Contact Binaries"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.2404.07149",
+      "id": "https://openalex.org/W4394780532",
+      "publication_date": "2024-04-10",
+      "title": "Tianyu: search for the second solar system and explore the dynamic universe"
+    },
+    {
+      "doi": "https://doi.org/10.1051/0004-6361/202553732",
+      "id": "https://openalex.org/W4410110755",
+      "publication_date": "2025-05-29",
+      "title": "A post-common-envelope binary with double-peaked Balmer emission lines from TMTS"
+    },
+    {
+      "doi": "https://doi.org/10.1093/mnras/staf1612",
+      "id": "https://openalex.org/W4414903690",
+      "publication_date": "2025-10-06",
+      "title": "The fractions of reflection effect systems detected in different subclasses of hot subdwarfs"
+    },
+    {
+      "doi": "https://doi.org/10.1051/0004-6361/202449519",
+      "id": "https://openalex.org/W4391671055",
+      "publication_date": "2024-06-01",
+      "title": "J0526+5934: A peculiar ultra-short-period double white dwarf"
+    },
+    {
+      "doi": "https://doi.org/10.1093/mnras/stae404",
+      "id": "https://openalex.org/W4391649182",
+      "publication_date": "2024-02-07",
+      "title": "Minute-Cadence Observations of the LAMOST Fields with the TMTS: V. Machine Learning Classification of TMTS Catalogues of Periodic Variable Stars"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1674-4527/adf713",
+      "id": "https://openalex.org/W4412866353",
+      "publication_date": "2025-09-12",
+      "title": "The Discovery of New Hot Subdwarf Stars in LAMOST DR12"
+    },
+    {
+      "doi": null,
+      "id": "https://openalex.org/W4394872259",
+      "publication_date": "2024-06-13",
+      "title": "J0526+5934: A peculiar ultra-short-period double white dwarf"
+    },
+    {
+      "doi": "https://doi.org/10.1093/mnras/stae1266",
+      "id": "https://openalex.org/W4396986707",
+      "publication_date": "2024-05-13",
+      "title": "The first low-mass eclipsing binary within the fully convective zone from TMTS"
+    },
+    {
+      "doi": "https://doi.org/10.3390/universe10090337",
+      "id": "https://openalex.org/W4401804461",
+      "publication_date": "2024-08-23",
+      "title": "Minute-Cadence Observations of the LAMOST Fields with the TMTS: IV\u2014Catalog of Cataclysmic Variables from the First 3-yr Survey"
+    },
+    {
+      "doi": null,
+      "id": "https://openalex.org/W7131486018",
+      "publication_date": "2026-01-01",
+      "title": "LISA gravitational wave sources from binary stellar evolution models"
+    },
+    {
+      "doi": "https://doi.org/10.1088/1742-6596/3234/1/012011",
+      "id": "https://openalex.org/W7160914178",
+      "publication_date": "2026-05-01",
+      "title": "The observation of AM CVn type star SDSS J080449.49+161624.8"
+    },
+    {
+      "doi": "https://doi.org/10.17265/2162-5298/2026.03.004",
+      "id": "https://openalex.org/W7167490886",
+      "publication_date": "2026-06-10",
+      "title": "The Secret of Gravitational Wave in Galactic Environment"
+    },
+    {
+      "doi": "https://doi.org/10.1051/0004-6361/202661212",
+      "id": "https://openalex.org/W7212026947",
+      "publication_date": "2026-11-30",
+      "title": "Multimessenger spectroscopy"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "argv": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-W",
+    "error::RuntimeWarning",
+    "verify_offline.py"
+  ],
+  "outputs_identical": true,
+  "packages": {
+    "astropy": "8.0.3",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.18.0"
+  },
+  "python": "3.12.0",
+  "runs": [
+    {
+      "elapsed": 33.049,
+      "inputs_sha256": "b8ad5ca46608a60dd5f6fd5f462eaa2bb787452478b4b07c9af5804a23aa55a3",
+      "output_sha256": {
+        "replay/aliases.csv": "855ce76e6e7930e9bd272bb197a04caaaa4494b1a236d8353b855f5ae266cfb8",
+        "replay/checks.png": "0ef3d42baddb96e742fe3fe4b3a19359aacf9fa3beaf5bc6b7d4c41fe3060a1e",
+        "replay/controls.csv": "bd696d6ba4bafaa633576c5de1c31f5f39b440f91ccfab5b4eae06e54f6b7711",
+        "replay/epochs.csv": "0b53c3cbe62ff9c8ce1dbf4662bd8187acbf6d3704c22657a76123596efdaed1",
+        "replay/exposure_clock.csv": "242b4d5510e04b7d4653915d2e76e9d20fa594137e284d127470629f53117f74",
+        "replay/literature.csv": "e8c9a31ff33567c1dece8c569e3df69e91c8154d0a094f27df0852182a7b4348",
+        "replay/point_mass.csv": "be1ebf2d522c23a1935d12cfb1b250e06ae0aea31e45256906d01bffb78c6020",
+        "replay/profile.csv": "7203aee7f524f48780c2fc7c7e9af47caa8624306951bae4c75aaf55aa8f6c09",
+        "replay/seasonal.csv": "6932ea2075ad6e8374b7a32f35c3c20832594edd185fec57f788b1e8f98d5049",
+        "replay/sensitivity.csv": "50e5b360f3faeadacb15fbaf586b7bcecf31adc716f523efec2ff319145c936d",
+        "replay/summary.json": "aca8cba44d98ea74fb347e33537e6c2250c8ac306ae31fa646acf33e5fffd459",
+        "replay/tess.csv": "6e6436db0c9fae73612f4ecc2fff17cdb056b7eb621c7533627299544c819b60",
+        "replay/timing.png": "6137c7444f9b9c17778b6a34355e6a2df2111b14c9b68ac66994c70a9ea690f4"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "J0526+5934 | N=1125 P=1230.374784709 s dP/dt=-7.00115 +/- 0.47413 (day) in 1e-12 s/s | null=0/199 | injected=7.5 recovered=7.870\r\nSeason jackknife 0.926, conditional on stable phase",
+      "tag": "a",
+      "utc": "2026-12-17T22:36:57Z",
+      "verifier_sha256": "f4257ef74730c2896805f1e20fb54128b0cd2c7abdab86c540dd765f70ddc128"
+    },
+    {
+      "elapsed": 29.869,
+      "inputs_sha256": "b8ad5ca46608a60dd5f6fd5f462eaa2bb787452478b4b07c9af5804a23aa55a3",
+      "output_sha256": {
+        "replay/aliases.csv": "855ce76e6e7930e9bd272bb197a04caaaa4494b1a236d8353b855f5ae266cfb8",
+        "replay/checks.png": "0ef3d42baddb96e742fe3fe4b3a19359aacf9fa3beaf5bc6b7d4c41fe3060a1e",
+        "replay/controls.csv": "bd696d6ba4bafaa633576c5de1c31f5f39b440f91ccfab5b4eae06e54f6b7711",
+        "replay/epochs.csv": "0b53c3cbe62ff9c8ce1dbf4662bd8187acbf6d3704c22657a76123596efdaed1",
+        "replay/exposure_clock.csv": "242b4d5510e04b7d4653915d2e76e9d20fa594137e284d127470629f53117f74",
+        "replay/literature.csv": "e8c9a31ff33567c1dece8c569e3df69e91c8154d0a094f27df0852182a7b4348",
+        "replay/point_mass.csv": "be1ebf2d522c23a1935d12cfb1b250e06ae0aea31e45256906d01bffb78c6020",
+        "replay/profile.csv": "7203aee7f524f48780c2fc7c7e9af47caa8624306951bae4c75aaf55aa8f6c09",
+        "replay/seasonal.csv": "6932ea2075ad6e8374b7a32f35c3c20832594edd185fec57f788b1e8f98d5049",
+        "replay/sensitivity.csv": "50e5b360f3faeadacb15fbaf586b7bcecf31adc716f523efec2ff319145c936d",
+        "replay/summary.json": "aca8cba44d98ea74fb347e33537e6c2250c8ac306ae31fa646acf33e5fffd459",
+        "replay/tess.csv": "6e6436db0c9fae73612f4ecc2fff17cdb056b7eb621c7533627299544c819b60",
+        "replay/timing.png": "6137c7444f9b9c17778b6a34355e6a2df2111b14c9b68ac66994c70a9ea690f4"
+      },
+      "rc": 0,
+      "stderr_bytes": 0,
+      "stdout": "J0526+5934 | N=1125 P=1230.374784709 s dP/dt=-7.00115 +/- 0.47413 (day) in 1e-12 s/s | null=0/199 | injected=7.5 recovered=7.870\r\nSeason jackknife 0.926, conditional on stable phase",
+      "tag": "b",
+      "utc": "2026-12-17T22:37:27Z",
+      "verifier_sha256": "f4257ef74730c2896805f1e20fb54128b0cd2c7abdab86c540dd765f70ddc128"
+    }
+  ],
+  "start": "2026-12-17T22:36:24Z"
+}

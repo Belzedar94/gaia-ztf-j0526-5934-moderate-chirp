@@ -1,0 +1,143 @@
+{
+  "aliases": [
+    "J0526+5934",
+    "J0526+59",
+    "J052610.42",
+    "J052610.43",
+    "J05261043",
+    "J052610.4",
+    "J0526104",
+    "TMTS J0526",
+    "TMTSJ0526",
+    "ZTF J0526",
+    "TIC 702774311",
+    "702774311",
+    "282679289838317184",
+    "PSO J081.5434+59.5792",
+    "20.506",
+    "1230.374",
+    "812104100004446",
+    "812204100016770",
+    "1815110100008385",
+    "1815210100012162",
+    "J052610+5934"
+  ],
+  "arxiv": {
+    "hits": [
+      [
+        "http://arxiv.org/abs/2307.00645v2",
+        "Electromagnetic characterization of the LISA verification binary ZTF J0526$+$5934"
+      ],
+      [
+        "http://arxiv.org/abs/2402.04443v1",
+        "J0526+5934: a peculiar ultra-short period double white dwarf"
+      ],
+      [
+        "http://arxiv.org/abs/2312.13612v2",
+        "A seven-Earth-radius helium-burning star inside a 20.5-min detached binary"
+      ]
+    ],
+    "total": "3"
+  },
+  "first_light": {
+    "2026-12-02": [],
+    "2026-12-03": [],
+    "2026-12-04": [],
+    "2026-12-05": [],
+    "2026-12-06": [],
+    "2026-12-07": [],
+    "2026-12-08": [],
+    "2026-12-09": [],
+    "2026-12-10": [],
+    "2026-12-11": [],
+    "2026-12-12": [
+      "ZTF J0526"
+    ],
+    "2026-12-13": [],
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": []
+  },
+  "index": {
+    "absent": [],
+    "accessed": "2026-12-17T21:06:33Z",
+    "md": 1431,
+    "prs": 168,
+    "sha": "8c3baaf558d51f475c4266604bc4f7a7df0093b6"
+  },
+  "skydex": {
+    "20.506": [
+      "findings/cep-ob3b-yso-j22572702.md",
+      "findings/elg-1-j155337.md",
+      "findings/gaia24bux-early-rise.md",
+      "findings/ztf-cam-j051702-cataclysmic-variable-candidate.md"
+    ],
+    "ZTF J0526": [
+      "findings/ztf-auriga-eccentric-eclipsing-binary.md",
+      "findings/ztf-three-ellipsoidal-compact-binaries.md"
+    ]
+  },
+  "utc": "2026-12-17T21:06:33Z",
+  "zenodo": {
+    "hits": [
+      [
+        6966037,
+        "FIGURE 2 in A new species of Xenasmatella (Polyporales, Basidiomycota) from southern China"
+      ],
+      [
+        6966039,
+        "FIGURE 3 in A new species of Xenasmatella (Polyporales, Basidiomycota) from southern China"
+      ],
+      [
+        248682,
+        "FIGURE 6 in Terraranans of the Lost World: a new species of Pristimantis (Amphibia, Craugastoridae) from Abakap\u00e1-tepui in the Chimant\u00e1 massif, Venezuelan Guayana, and additions to the knowledge of P. muchimuk"
+      ],
+      [
+        7896816,
+        "Continuous ex vivo glucose sensing in human physiological fluids using an enzymatic sensor in a vein replica"
+      ],
+      [
+        345620,
+        "Une premi\u00e8re exp\u00e9rience d'enregistrement des actes royaux sous Philippe le Bel : le Livre\u00a0rouge de la Chambre des comptes"
+      ],
+      [
+        6219429,
+        "Plagiotaphrus sulcifer Attems 1914"
+      ],
+      [
+        5614495,
+        "Pristimantis muchimuk Barrio-Amoros, Mesa, Brewer-Carias & McDiarmid 2010"
+      ],
+      [
+        14248847,
+        "Eusiroides dimorphus Guedes-Silva, Souza-Filho and Tavares 2024, sp. n."
+      ],
+      [
+        16877308,
+        "Astyanax dnophos Lima & Zuanon 2004, new species"
+      ],
+      [
+        5941397,
+        "Scyphoproctus robustus Silva & Amaral 2019, sp. nov."
+      ],
+      [
+        6982128,
+        "Neotrops darwini Grismado & Ram\u00edrez 2013, new species"
+      ],
+      [
+        6215175,
+        "Diasporus ventrimaculatus Chaves, Garc\u00eda-Rodr\u00edguez, Mora & Leal, 2009, sp. nov."
+      ],
+      [
+        6145030,
+        "Collessiama damani Lambkin, sp. nov."
+      ],
+      [
+        10041156,
+        "Portable Prussian Blue-Based Sensor for Bacterial Detection in Urine"
+      ]
+    ],
+    "total": 14
+  }
+}

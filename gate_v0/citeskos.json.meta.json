@@ -1,0 +1,17 @@
+{
+  "accessed": "2026-12-17T21:13:41Z",
+  "content_type": "application/json",
+  "last_modified": null,
+  "request": {
+    "get": {
+      "filter": "cites:W4389687367",
+      "per_page": 175,
+      "select": "id,title,doi,publication_date"
+    },
+    "headers": null,
+    "post": null,
+    "url": "https://api.openalex.org/works"
+  },
+  "sha256": "d65cc9865b1baa0109e12627741125c547676bc73245f89f612f31c993987f97",
+  "size": 3346
+}

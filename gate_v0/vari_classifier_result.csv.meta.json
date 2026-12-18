@@ -1,0 +1,19 @@
+{
+  "accessed": "2026-12-17T21:07:59Z",
+  "content_type": "text/csv",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": {
+      "FORMAT": "csv",
+      "LANG": "ADQL",
+      "MAXREC": "100000",
+      "QUERY": "SELECT * FROM gaiadr4.vari_classifier_result WHERE source_id=282679289838317184",
+      "REQUEST": "doQuery"
+    },
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+  },
+  "sha256": "ed09412850c2dc825c2574856a6afe2f08e0b60b57d962caf5d61be8587ba235",
+  "size": 1229
+}

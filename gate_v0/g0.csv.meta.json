@@ -1,0 +1,19 @@
+{
+  "accessed": "2026-12-17T21:00:06Z",
+  "content_type": "text/csv",
+  "last_modified": null,
+  "request": {
+    "get": null,
+    "headers": null,
+    "post": {
+      "FORMAT": "csv",
+      "LANG": "ADQL",
+      "MAXREC": "100000",
+      "QUERY": "SELECT source_id,phot_g_mean_mag as g,bp_rp as c,parallax as plx,parallax_error as ep,ruwe,astrometry_origin,ipd_frac_multi_peak as mp,blended,phot_variable_best_class as var,teff,logg,mh,ag,ebpminrp as eb,ap_origin,vbroad as vb,vbroad_error as evb,fraction_double_lined as dbl,rv_assumed_sb2 as sb2,rvs_spec_sig_to_noise as snr,rv_nb_transits,ecl_lat,l,b,tentative_parallax_bias,ra,dec,pmra,pmdec FROM gaiadr4.gaia_source WHERE source_id IN (282679289838317184)",
+      "REQUEST": "doQuery"
+    },
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync"
+  },
+  "sha256": "3b8a9935790c4dba83972912e907709fdf85d27f79d7626cf1ce0e6ef6b9bac2",
+  "size": 484
+}

@@ -1,0 +1,13 @@
+{
+  "request": {
+    "url": "https://anonftp.cosmos.esa.int/pub/GAIA_PUBLIC_DATA/Gaia_DR4/gaia-dr4-coefficients-for-photometric-error-renormalization.zip",
+    "get": null,
+    "post": null,
+    "headers": null
+  },
+  "accessed": "2026-12-17T22:35:15Z",
+  "size": 5656,
+  "sha256": "5f77c4e58643d855f63cd8d1894b8c5bfc169fa9c2eafd85fc6308885cb1fd3f",
+  "content_type": null,
+  "last_modified": "Thu, 12 Nov 2026 13:16:21 GMT"
+}
